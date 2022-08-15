@@ -22,6 +22,9 @@ https://docs.google.com/spreadsheets/d/1iIL7vdxHRtr9ipP3f8quae1W0L4YTAoDZUbQ2q_i
 Tileset Drive:
 https://drive.google.com/drive/folders/1ZXgsfFB3gKb-p4FPFUS7PJTqPKS3fOJ3
 
+Concepts without Tiles:
+https://drive.google.com/drive/folders/1Vrd_089Sd-xYv_xNEgzxsPLPOeuQgc_F
+
 ---
 
 **Story & Quests:**
