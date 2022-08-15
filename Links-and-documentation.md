@@ -14,11 +14,9 @@
 
 **Mapping:**
 
-Tileset Drive:
-https://drive.google.com/drive/folders/1ZXgsfFB3gKb-p4FPFUS7PJTqPKS3fOJ3
+[Tileset Drive](https://drive.google.com/drive/folders/1ZXgsfFB3gKb-p4FPFUS7PJTqPKS3fOJ3)
 
-Concepts without Tiles:
-https://drive.google.com/drive/folders/1Vrd_089Sd-xYv_xNEgzxsPLPOeuQgc_F
+[Concepts without Tiles](https://drive.google.com/drive/folders/1Vrd_089Sd-xYv_xNEgzxsPLPOeuQgc_F)
 
 ---
 
