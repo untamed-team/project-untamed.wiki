@@ -1,10 +1,8 @@
 **Art:**
 
-Demo Dex Drive: 
-https://drive.google.com/drive/folders/1DYQ61YAeP-r_2jTBAUNHaYOVFdTD2DL_
+[Demo Dex Drive](https://drive.google.com/drive/folders/1DYQ61YAeP-r_2jTBAUNHaYOVFdTD2DL_)
 
-Full Dex Drive: 
-https://drive.google.com/drive/folders/1N_e5jiFb5aOngq_3QEY0yPK-B-MzpNJ_
+[Full Dex Drive](https://drive.google.com/drive/folders/1N_e5jiFb5aOngq_3QEY0yPK-B-MzpNJ_)
 
 NPC Drive: 
 https://drive.google.com/drive/folders/1l6pikaFrQzDbKdUpcVK21INyW1IotQjs
