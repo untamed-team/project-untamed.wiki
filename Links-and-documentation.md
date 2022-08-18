@@ -26,6 +26,8 @@
 
 [Mazah Game Draft](https://docs.google.com/document/d/1rtongskt4hTz5dJdAURurJcD5nfC4w2TfWroKPaIffE/edit)
 
+[Quests and Side-Quests](https://docs.google.com/document/d/1-i1m4TJVM1TpPoJNnLG0zNz7AybBEI6id2S25EF4c38/edit)
+
 ---
 
 **Music:**
