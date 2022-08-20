@@ -2,6 +2,10 @@
 
 [Mazah Regional Dex](https://docs.google.com/spreadsheets/d/1bIKfLyQMxrzFLBQm7SZIVUlNtstJzFV5BXvTDA2NkRo/edit#gid=0)
 
+[Movesets and Stats](https://docs.google.com/spreadsheets/d/1EYhwEG0IhT-7N0Ael7OmTa3KRDR3IGyf4uxx13BUBRU/edit#gid=0)
+
+[Wiki](https://minimelos-hive.fandom.com/wiki/Minimelo%27s_Hive_Wiki)
+
 ---
 
 **Art:**
