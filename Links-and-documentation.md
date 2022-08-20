@@ -1,3 +1,8 @@
+**Dex:**
+
+[Mazah Regional Dex](https://docs.google.com/spreadsheets/d/1bIKfLyQMxrzFLBQm7SZIVUlNtstJzFV5BXvTDA2NkRo/edit#gid=0)
+---
+
 **Art:**
 
 [Demo Dex Drive](https://drive.google.com/drive/folders/1DYQ61YAeP-r_2jTBAUNHaYOVFdTD2DL_)
